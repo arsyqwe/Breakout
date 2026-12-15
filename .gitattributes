@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Unity template files, not project code
+*.wlt linguist-vendored
+Packages/** linguist-vendored
+Assets/MediaPipeUnity/** linguist-vendored
+Assets/TextMesh*/** linguist-vendored
